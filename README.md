@@ -26,44 +26,33 @@ AWS CloudWatch
   ├── Tracks API metrics
   └── Captures errors & performance data
 
-## 🏗️ System Architecture Diagram
+## **🧰 Tech Stack**
 
-```text
-+----------------------+
-|  Local Ubuntu VM     |
-|----------------------|
-| Train ML Model       |
-| Scikit-Learn         |
-| Export Coefficients  |
-+----------+-----------+
-           |
-           v
-+----------------------+
-| Amazon S3            |
-|----------------------|
-| model.json           |
-+----------+-----------+
-           |
-           v
-+----------------------+
-| AWS Lambda           |
-|----------------------|
-| Python Inference     |
-| Pure Math Execution  |
-+----------+-----------+
-           |
-           v
-+----------------------+
-| API Gateway (REST)   |
-|----------------------|
-| POST /predict        |
-+----------+-----------+
-           |
-           v
-+----------------------+
-| Client               |
-| curl / Postman / UI  |
-+----------------------+
+### **🤖 Machine Learning**
+- Python  
+- Pandas  
+- Scikit-Learn  
+- Linear Regression  
 
-Monitoring & Logs  → AWS CloudWatch
-Security           → IAM Roles
+---
+
+### **☁️ Cloud & DevOps**
+- AWS Lambda  
+- AWS API Gateway (REST)  
+- Amazon S3  
+- AWS IAM  
+- AWS CloudWatch  
+- AWS CLI  
+- Serverless Architecture  
+
+---
+
+### **🛠️ Tools & Operating System**
+- Ubuntu (VMware)  
+- Git  
+- GitHub  
+- curl  
+<h2><strong>🧰 Tech Stack</strong></h2>
+
+<h3><strong>🤖 Machine Learning</strong></h3>
+
