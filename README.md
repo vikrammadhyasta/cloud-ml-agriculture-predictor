@@ -1,29 +1,27 @@
-## ✨ Features
+## 🏗️ Architecture Overview
 
-- 🤖 Machine Learning–based prediction system  
-- 🌱 Agriculture-focused dataset processing  
-- ☁️ Cloud-compatible project structure  
-- 📊 Data preprocessing and feature handling  
-- 🧠 Model training and evaluation   
+```text
+Local Ubuntu VM
+  ├── Train ML model using Python & Scikit-Learn
+  ├── Export trained model coefficients
+  └── Save model in lightweight JSON format (model.json)
 
----
+Amazon S3
+  ├── Stores optimized ML model file (model.json)
+  └── Acts as model storage for cloud inference
 
-## 🏗️ Project Structure
-cloud-ml-agriculture-predictor/
-│
-├── data/ # Dataset files
-├── models/ # Trained ML models
-├── notebooks/ # Jupyter notebooks
-├── src/ # Source code
-├── requirements.txt # Python dependencies
-└── README.md
+AWS Lambda
+  ├── Loads model coefficients from S3
+  ├── Performs inference using pure Python math
+  ├── No heavy ML libraries
+  └── Optimized for Lambda memory & execution limits
 
-## 🧰 Technologies Used
+AWS API Gateway
+  ├── Exposes REST endpoint: POST /predict
+  ├── Handles HTTPS requests
+  └── Routes requests to Lambda
 
-- **Python**
-- **Pandas**
-- **NumPy**
-- **Scikit-learn**
-- **Jupyter Notebook**
-- **Cloud Platform (optional – AWS / GCP / Azure)**
-
+AWS CloudWatch
+  ├── Logs Lambda execution
+  ├── Tracks API metrics
+  └── Captures errors & performance data
