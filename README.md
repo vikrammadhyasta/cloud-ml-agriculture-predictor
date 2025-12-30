@@ -1,52 +1,23 @@
- architecture_overview: |
-    **🏗️ Architecture Overview**
-    
-    Local Ubuntu VM
-      → Train ML model (Scikit-Learn)
-      → Extract model coefficients
-    
-    Amazon S3
-      → Stores lightweight model.json
-    
-    AWS Lambda
-      → Loads model from S3
-      → Performs inference using pure Python math
-    
-    API Gateway
-      → Exposes POST /predict endpoint
-    
-    CloudWatch
-      → Logs & metrics for debugging
+# 🌾 Cloud ML Agriculture Predictor
 
-  architecture_diagram_mermaid: |
-    ```mermaid
-    flowchart LR
-        A[Local Ubuntu VM<br/>ML Training] --> B[Extract Coefficients]
-        B --> C[Amazon S3<br/>model.json]
-        C --> D[AWS Lambda<br/>Serverless Inference]
-        D --> E[API Gateway<br/>POST /predict]
-        E --> F[Client<br/>curl / Postman]
-        D --> G[CloudWatch Logs]
-        E --> G
-    ```
+![Agriculture AI Banner](https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=1350&q=80)
 
-  tech_stack: |
-    **🛠️ Tech Stack Used**
-    
-    **Machine Learning**
-    - Python
-    - Pandas
-    - Scikit-Learn (Linear Regression)
-    
-    **Cloud & DevOps**
-    - AWS Lambda
-    - API Gateway (REST)
-    - Amazon S3
-    - IAM (Least Privilege)
-    - CloudWatch
-    
-    **Tools**
-    - Ubuntu (VMware)
-    - AWS CLI
-    - Git & GitHub
-    - curl
+> 🚜 **A cloud-based machine learning system that predicts agricultural outcomes using data-driven intelligence.**
+
+The **Cloud ML Agriculture Predictor** leverages **machine learning models deployed on the cloud** to assist farmers, researchers, and agritech developers in making informed agricultural decisions such as crop prediction, yield estimation, and data-driven recommendations.
+
+---
+
+## ✨ Key Features
+
+- 🤖 Machine Learning–based predictions  
+- ☁️ Cloud-ready architecture  
+- 🌱 Designed for agricultural datasets  
+- 📊 Data preprocessing and model training  
+- ⚡ Scalable and efficient  
+- 🧠 Supports experimentation and improvement  
+
+---
+
+## 🏗️ Project Structure
+
